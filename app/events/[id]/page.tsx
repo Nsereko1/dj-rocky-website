@@ -3,6 +3,49 @@ import { notFound } from 'next/navigation'
 import Image from 'next/image'
 import TicketSelector from './TicketSelector'
 
+// ✅ ADD THIS: Generate metadata for social media sharing
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+  const event = await prisma.event.findUnique({
+    where: { id },
+  })
+
+  if (!event) return {}
+
+  const title = `${event.title} | DJ Rocky`
+  const description = event.description || `Join us for ${event.title} at ${event.venue}. Book your tickets now!`
+  const imageUrl = event.image 
+    ? `https://www.djrockyworld.com${event.image}` 
+    : 'https://www.djrockyworld.com/og-image.jpg' // Create a default OG image
+
+  return {
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      images: [
+        {
+          url: imageUrl,
+          width: 1200,
+          height: 630,
+          alt: `Flyer for ${event.title}`,
+        },
+      ],
+      locale: 'en_US',
+      type: 'website',
+      siteName: 'DJ Rocky',
+      url: `https://www.djrockyworld.com/events/${id}`,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [imageUrl],
+    },
+  }
+}
+
 export default async function EventDetail({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
   const event = await prisma.event.findUnique({
