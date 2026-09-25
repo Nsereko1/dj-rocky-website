@@ -7,7 +7,7 @@ export default function VideoSection() {
     },
     {
       id: "4rZmsPXBsoE",
-      title: "DJ Rocky Video",
+      title: "DJ Rocky - Bitandike ft Dokta Brain(DoorKey)",
     },
   ];
 
