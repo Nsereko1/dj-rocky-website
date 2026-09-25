@@ -3,7 +3,7 @@ export default function VideoSection() {
   const videos = [
     {
       id: "P3YjswnrbEY",
-      title: "Latest Video Single",
+      title: "Latest Single",
     },
     {
       id: "4rZmsPXBsoE",
