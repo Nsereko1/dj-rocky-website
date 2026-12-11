@@ -1,3 +1,4 @@
+
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
@@ -9,7 +10,7 @@ import StructuredData from "./components/StructuredData";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import CookieConsent from "./components/CookieConsent";
-import SessionProviderWrapper from "./components/SessionProviderWrapper"; // <-- new import
+import SessionProviderWrapper from "./components/SessionProviderWrapper";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -42,22 +43,48 @@ export const metadata: Metadata = {
     default: "DJ Rocky | Future Afro Pioneer | Ugandan DJ & Producer",
     template: "%s | DJ Rocky",
   },
-  description: "DJ Rocky - Busuulwa Peter Nsereko,  Ugandn Dj & Record roducer, software engineer & entrepreneur. Book Now For events, festivals, and Exclusive Partnerships.",
-  
+
+  description:
+    "DJ Rocky - Busuulwa Peter Nsereko, Ugandan DJ & Record Producer, software engineer & entrepreneur. Book Now For events, festivals, and Exclusive Partnerships.",
+
   // Application metadata
   applicationName: "DJ Rocky Official",
   generator: "Next.js",
+
   keywords: [
-    "DJ Rocky", "Ugandan DJ", "Future Afro", "African EDM", "DJ Producer", 
-    "Uganda music", "African music", "Dancehall fusion", "Electronic music Africa",
-    "Busuulwa Peter Nsereko", "WME Records", "BMLN Music", "African entertainment",
-    "best DJ Uganda", "top African DJ", "international DJ", "music producer Uganda",
-    "AfroBeats DJ", "EDM Africa", "festival DJ", "club DJ Kampala"
+    "DJ Rocky",
+    "Ugandan DJ",
+    "Future Afro",
+    "African EDM",
+    "DJ Producer",
+    "Uganda music",
+    "African music",
+    "Dancehall fusion",
+    "Electronic music Africa",
+    "Busuulwa Peter Nsereko",
+    "WME Records",
+    "BMLN Music",
+    "African entertainment",
+    "best DJ Uganda",
+    "top African DJ",
+    "international DJ",
+    "music producer Uganda",
+    "AfroBeats DJ",
+    "EDM Africa",
+    "festival DJ",
+    "club DJ Kampala",
   ],
-  authors: [{ name: "DJ Rocky", url: "https://www.djrockyworld.com" }],
+
+  authors: [
+    {
+      name: "DJ Rocky",
+      url: "https://www.djrockyworld.com",
+    },
+  ],
+
   creator: "DJ Rocky",
   publisher: "WME Records",
-  
+
   // Format detection
   formatDetection: {
     email: true,
@@ -65,7 +92,7 @@ export const metadata: Metadata = {
     telephone: true,
     date: true,
   },
-  
+
   // Icons
   icons: {
     icon: [
@@ -73,17 +100,26 @@ export const metadata: Metadata = {
       { url: "/icon.svg", type: "image/svg+xml" },
     ],
     apple: [
-      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
+      {
+        url: "/apple-icon.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
     ],
     other: [
-      { rel: "mask-icon", url: "/safari-pinned-tab.svg", color: "#000000" },
+      {
+        rel: "mask-icon",
+        url: "/safari-pinned-tab.svg",
+        color: "#000000",
+      },
     ],
   },
-  
+
   // Open Graph (Facebook, LinkedIn, WhatsApp)
   openGraph: {
-    title: "DJ Rocky | King of Future Afro  | Dj/Producer",
-    description: "DJ Rocky - Ugandan DJ/Record Producer, and Global Entertainer.",
+    title: "DJ Rocky | King of Future Afro | DJ/Producer",
+    description:
+      "DJ Rocky - Ugandan DJ/Record Producer, and Global Entertainer.",
     url: "https://www.djrockyworld.com",
     siteName: "DJ Rocky Official",
     images: [
@@ -101,7 +137,7 @@ export const metadata: Metadata = {
     phoneNumbers: ["+256703587550"],
     countryName: "Uganda",
   },
-  
+
   // Twitter/X Cards
   twitter: {
     card: "summary_large_image",
@@ -118,7 +154,7 @@ export const metadata: Metadata = {
       },
     ],
   },
-  
+
   // Verification for search engines
   verification: {
     google: "YOUR_GOOGLE_VERIFICATION_CODE",
@@ -129,7 +165,7 @@ export const metadata: Metadata = {
       "facebook-domain-verification": "YOUR_FACEBOOK_VERIFICATION_CODE",
     },
   },
-  
+
   // Apple specific
   appleWebApp: {
     capable: true,
@@ -138,11 +174,12 @@ export const metadata: Metadata = {
     startupImage: [
       {
         url: "/apple-splash-2048-2732.jpg",
-        media: "(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2)",
+        media:
+          "(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2)",
       },
     ],
   },
-  
+
   // App Links
   appLinks: {
     ios: {
@@ -158,7 +195,7 @@ export const metadata: Metadata = {
       should_fallback: true,
     },
   },
-  
+
   // Robots directives
   robots: {
     index: true,
@@ -173,11 +210,11 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  
+
   // Category and classification
   category: "Entertainment",
   classification: "Music Artist, DJ, Producer",
-  
+
   // Other metadata
   alternates: {
     canonical: "https://www.djrockyworld.com",
@@ -187,24 +224,30 @@ export const metadata: Metadata = {
       "fr-FR": "https://www.djrockyworld.com/fr",
     },
   },
-  
+
   // Assets
   assets: [
     "https://www.djrockyworld.com/artwork.jpg",
     "https://www.djrockyworld.com/logo.svg",
   ],
-  
+
   // Archives
   archives: [
     "https://www.djrockyworld.com/archive/2024",
     "https://www.djrockyworld.com/archive/2025",
   ],
-  
+
   // Bookmark
   bookmarks: [
     "https://www.djrockyworld.com/music",
     "https://www.djrockyworld.com/video",
   ],
+
+  // ChatGPT Business Profile Website Verification
+  other: {
+    "business-profile-verification":
+      "QOrXzlm4rF2MIPKHpQ5AtioXHsJE50JENJjxd060qJs",
+  },
 };
 
 export default function RootLayout({
@@ -220,22 +263,31 @@ export default function RootLayout({
       <head>
         {/* Preconnect to external domains */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
         <link rel="preconnect" href="https://open.spotify.com" />
         <link rel="preconnect" href="https://www.youtube.com" />
-        
+
         {/* DNS Prefetch */}
         <link rel="dns-prefetch" href="https://open.spotify.com" />
         <link rel="dns-prefetch" href="https://www.youtube.com" />
         <link rel="dns-prefetch" href="https://i.ytimg.com" />
         <link rel="dns-prefetch" href="https://i.scdn.co" />
-        
+
         {/* Manifest */}
         <link rel="manifest" href="/manifest.json" />
-        
+
         {/* RSS Feed */}
-        <link rel="alternate" type="application/rss+xml" title="DJ Rocky News RSS" href="/rss.xml" />
-        
+        <link
+          rel="alternate"
+          type="application/rss+xml"
+          title="DJ Rocky News RSS"
+          href="/rss.xml"
+        />
+
         {/* Umami Analytics - Privacy-focused tracking */}
         <Script
           defer
@@ -244,16 +296,18 @@ export default function RootLayout({
           strategy="afterInteractive"
         />
       </head>
+
       <body className="min-h-full flex flex-col">
         <SessionProviderWrapper>
           <StructuredData />
+
           <ModalProvider>
             <Navigation />
             <main className="flex-1">{children}</main>
             <Footer />
           </ModalProvider>
+
           <Analytics />
-          
           <SpeedInsights />
         </SessionProviderWrapper>
       </body>
